@@ -1,0 +1,601 @@
+order_id,order_date,region,product,channel,unit_price,quantity,revenue,cost,profit,customer_satisfaction,customer_feedback
+ORD10295,2025-01-01,South,Electro Mini,Online,1096.15,4,4384.6,2867.04,1517.56,3,"Absolutely love this product, works perfectly!"
+ORD10345,2025-01-01,North,Electro Mini,Marketplace,3795.63,3,11386.89,8277.25,3109.64,3,"Best purchase I made this year, five stars."
+ORD10274,2025-01-03,South,Electro Lite,Partner,3884.46,2,7768.92,5169.98,2598.94,2,"Average experience overall, no major issues."
+ORD10437,2025-01-03,Central,Electro Ultra,Marketplace,2916.18,2,5832.36,3563.21,2269.15,2,"It's decent for the price, nothing special."
+ORD10130,2025-01-04,South,Electro Lite,Marketplace,812.13,12,9745.56,6594.18,3151.38,4,"Excellent value for money, will buy again."
+ORD10317,2025-01-04,West,Electro Pro X1,Retail Store,2935.95,11,32295.45,23185.38,9110.07,1,"Not worth the price, quality feels cheap."
+ORD10104,2025-01-05,Central,Electro Pro X1,Marketplace,4246.78,5,21233.9,14973.05,6260.85,2,"Super easy to set up and use, very satisfied."
+ORD10326,2025-01-07,North,Electro Lite,Retail Store,1390.6,7,9734.2,6078.5,3655.7,5,"The product is okay, does what it says."
+ORD10510,2025-01-07,North,Electro Lite,Marketplace,3969.51,8,31756.08,19035.62,12720.46,4,Customer service was slow and unhelpful.
+ORD10166,2025-01-09,East,Electro Pro X1,Partner,1584.07,11,17424.77,11773.07,5651.7,2,"It's decent for the price, nothing special."
+ORD10245,2025-01-09,North,Electro Ultra,Marketplace,552.33,9,4970.97,3452.03,1518.94,1,The build quality exceeded my expectations.
+ORD10519,2025-01-10,Central,Electro Max,Retail Store,1942.12,2,3884.24,2647.72,1236.52,2,"Best purchase I made this year, five stars."
+ORD10546,2025-01-10,East,Electro Mini,Retail Store,4908.07,9,44172.63,32922.85,11249.78,4,"Super easy to set up and use, very satisfied."
+ORD10582,2025-01-10,South,Electro Ultra,Partner,4096.91,6,24581.46,13845.33,10736.13,3,"Absolutely love this product, works perfectly!"
+ORD10371,2025-01-11,North,Electro Mini,Retail Store,3412.17,10,34121.7,24232.31,9889.39,3,The build quality exceeded my expectations.
+ORD10227,2025-01-12,East,Electro Mini,Marketplace,2892.7,4,11570.8,6936.72,4634.08,2,The build quality exceeded my expectations.
+ORD10339,2025-01-12,South,Electro Ultra,Retail Store,3983.65,9,35852.85,25890.56,9962.29,4,"Not worth the price, quality feels cheap."
+ORD10388,2025-01-12,Central,Electro Ultra,Retail Store,1053.23,12,12638.76,8595.72,4043.04,5,The build quality exceeded my expectations.
+ORD10531,2025-01-12,East,Electro Ultra,Retail Store,923.29,8,7386.32,4587.87,2798.45,5,"Super easy to set up and use, very satisfied."
+ORD10336,2025-01-15,East,Electro Ultra,Retail Store,3032.99,4,12131.96,8702.73,3429.23,5,"Delivery was delayed by two weeks, frustrating experience."
+ORD10078,2025-01-17,South,Electro Max,Partner,3662.44,8,29299.52,16531.84,12767.68,5,The build quality exceeded my expectations.
+ORD10284,2025-01-17,West,Electro Max,Partner,4378.9,2,8757.8,5585.85,3171.95,2,Customer service was slow and unhelpful.
+ORD10097,2025-01-19,Central,Electro Pro X1,Retail Store,3339.22,5,16696.1,12513.48,4182.62,1,"Packaging was fine, product works as described."
+ORD10063,2025-01-22,East,Electro Ultra,Marketplace,3475.85,2,6951.7,4526.89,2424.81,4,"Best purchase I made this year, five stars."
+ORD10283,2025-01-22,West,Electro Ultra,Retail Store,4952.99,2,9905.98,6906.43,2999.55,3,Delivery took a bit longer than expected.
+ORD10514,2025-01-22,Central,Electro Mini,Retail Store,2170.29,2,4340.58,2603.24,1737.34,1,"Super easy to set up and use, very satisfied."
+ORD10004,2025-01-23,West,Electro Ultra,Online,4878.02,7,34146.14,19318.52,14827.62,5,"Super easy to set up and use, very satisfied."
+ORD10154,2025-01-23,West,Electro Max,Retail Store,4862.15,10,48621.5,29512.55,19108.95,2,"Packaging was fine, product works as described."
+ORD10167,2025-01-23,East,Electro Ultra,Partner,4159.79,3,12479.37,8936.19,3543.18,2,"Packaging was fine, product works as described."
+ORD10229,2025-01-23,West,Electro Mini,Retail Store,2927.92,1,2927.92,1692.42,1235.5,5,Customer service was slow and unhelpful.
+ORD10434,2025-01-24,North,Electro Max,Online,1803.26,11,19835.86,12105.23,7730.63,4,Amazing experience from order to delivery.
+ORD10191,2025-01-26,East,Electro Mini,Marketplace,1616.22,3,4848.66,3455.62,1393.04,3,"Would not recommend, had a lot of issues."
+ORD10209,2025-01-26,Central,Electro Lite,Retail Store,735.21,7,5146.47,3170.53,1975.94,1,Customer support was very helpful and quick.
+ORD10363,2025-01-26,West,Electro Max,Partner,590.05,5,2950.25,1806.11,1144.14,1,"Would not recommend, had a lot of issues."
+ORD10536,2025-01-26,West,Electro Mini,Online,1498.39,5,7491.95,5298.86,2193.09,1,"Super easy to set up and use, very satisfied."
+ORD10132,2025-01-27,South,Electro Lite,Online,3531.86,5,17659.3,11277.63,6381.67,4,Amazing experience from order to delivery.
+ORD10159,2025-01-28,West,Electro Ultra,Partner,1560.0,2,3120.0,1949.95,1170.05,3,"Great quality and fast delivery, highly recommend."
+ORD10439,2025-01-28,Central,Electro Mini,Online,1806.94,2,3613.88,2168.82,1445.06,3,Amazing experience from order to delivery.
+ORD10535,2025-01-28,East,Electro Ultra,Online,1935.92,10,19359.2,11226.71,8132.49,2,"Excellent value for money, will buy again."
+ORD10542,2025-01-28,South,Electro Ultra,Retail Store,4408.39,5,22041.95,12183.61,9858.34,3,"The product is okay, does what it says."
+ORD10534,2025-01-29,East,Electro Max,Marketplace,2373.35,2,4746.7,3436.41,1310.29,4,"Absolutely love this product, works perfectly!"
+ORD10015,2025-01-30,South,Electro Ultra,Online,884.44,8,7075.52,5046.29,2029.23,2,The product arrived damaged and support was unresponsive.
+ORD10025,2025-01-30,North,Electro Ultra,Marketplace,2761.83,9,24856.47,14453.7,10402.77,2,"Very disappointed, the product stopped working in a week."
+ORD10367,2025-01-30,South,Electro Pro X1,Marketplace,726.52,6,4359.12,3011.83,1347.29,5,Amazing experience from order to delivery.
+ORD10080,2025-01-31,South,Electro Max,Partner,2475.19,8,19801.52,13618.21,6183.31,5,"It's decent for the price, nothing special."
+ORD10515,2025-01-31,East,Electro Lite,Online,1065.22,4,4260.88,2613.4,1647.48,4,"It's decent for the price, nothing special."
+ORD10354,2025-02-01,South,Electro Pro X1,Online,3505.64,9,31550.76,19965.24,11585.52,5,Delivery took a bit longer than expected.
+ORD10355,2025-02-01,West,Electro Ultra,Marketplace,4844.32,11,53287.52,38547.06,14740.46,4,"Excellent value for money, will buy again."
+ORD10260,2025-02-02,South,Electro Mini,Partner,2393.96,8,19151.68,13531.3,5620.38,4,"Excellent value for money, will buy again."
+ORD10374,2025-02-02,East,Electro Max,Partner,4375.71,5,21878.55,14904.19,6974.36,3,"Would not recommend, had a lot of issues."
+ORD10386,2025-02-03,North,Electro Max,Partner,2550.67,9,22956.03,15363.87,7592.16,3,Customer support was very helpful and quick.
+ORD10425,2025-02-04,Central,Electro Lite,Marketplace,2942.86,7,20600.02,11708.83,8891.19,3,"Excellent value for money, will buy again."
+ORD10579,2025-02-04,East,Electro Max,Partner,3950.65,2,7901.3,5429.51,2471.79,2,"Absolutely love this product, works perfectly!"
+ORD10026,2025-02-05,Central,Electro Pro X1,Retail Store,2315.99,10,23159.9,13878.41,9281.49,1,"Average experience overall, no major issues."
+ORD10029,2025-02-07,Central,Electro Lite,Partner,1095.05,6,6570.3,4771.17,1799.13,3,"Not worth the price, quality feels cheap."
+ORD10143,2025-02-07,East,Electro Mini,Marketplace,668.23,6,4009.38,2872.08,1137.3,5,"Great quality and fast delivery, highly recommend."
+ORD10266,2025-02-07,West,Electro Ultra,Marketplace,3119.1,9,28071.9,18283.86,9788.04,4,"Would not recommend, had a lot of issues."
+ORD10347,2025-02-07,North,Electro Max,Online,1933.23,2,3866.46,2183.93,1682.53,2,"Best purchase I made this year, five stars."
+ORD10432,2025-02-07,North,Electro Lite,Partner,3010.38,10,30103.8,21503.86,8599.94,4,"Delivery was delayed by two weeks, frustrating experience."
+ORD10062,2025-02-08,Central,Electro Lite,Online,3636.37,5,18181.85,13092.0,5089.85,5,"The product is okay, does what it says."
+ORD10243,2025-02-08,North,Electro Pro X1,Marketplace,1117.71,11,12294.81,7331.23,4963.58,2,"The product is okay, does what it says."
+ORD10348,2025-02-08,Central,Electro Pro X1,Partner,3172.14,10,31721.4,23113.65,8607.75,2,"Packaging was fine, product works as described."
+ORD10395,2025-02-08,North,Electro Max,Retail Store,2554.38,5,12771.9,7699.22,5072.68,1,Customer support was very helpful and quick.
+ORD10404,2025-02-08,West,Electro Max,Retail Store,1988.03,5,9940.15,5567.18,4372.97,4,"Best purchase I made this year, five stars."
+ORD10469,2025-02-10,Central,Electro Pro X1,Marketplace,4687.08,7,32809.56,22074.05,10735.51,2,"Absolutely love this product, works perfectly!"
+ORD10492,2025-02-10,West,Electro Ultra,Partner,2585.88,3,7757.64,5613.83,2143.81,4,"It's decent for the price, nothing special."
+ORD10523,2025-02-10,West,Electro Pro X1,Partner,3010.09,7,21070.63,15052.97,6017.66,5,"The product is okay, does what it says."
+ORD10149,2025-02-11,Central,Electro Lite,Partner,1895.04,11,20845.44,14377.02,6468.42,3,"Great quality and fast delivery, highly recommend."
+ORD10226,2025-02-11,Central,Electro Lite,Partner,1032.85,9,9295.65,5843.35,3452.3,1,"Excellent value for money, will buy again."
+ORD10509,2025-02-11,South,Electro Pro X1,Partner,3989.44,2,7978.88,5255.2,2723.68,4,The build quality exceeded my expectations.
+ORD10249,2025-02-12,West,Electro Mini,Partner,3045.35,2,6090.7,4439.87,1650.83,2,Customer service was slow and unhelpful.
+ORD10281,2025-02-12,Central,Electro Pro X1,Retail Store,1813.4,5,9067.0,5394.58,3672.42,5,Amazing experience from order to delivery.
+ORD10497,2025-02-12,North,Electro Max,Retail Store,878.4,7,6148.8,3762.29,2386.51,4,The build quality exceeded my expectations.
+ORD10257,2025-02-14,South,Electro Mini,Marketplace,3005.43,9,27048.87,17084.31,9964.56,5,"Super easy to set up and use, very satisfied."
+ORD10472,2025-02-14,East,Electro Mini,Partner,3512.48,7,24587.36,16405.08,8182.28,1,"Great quality and fast delivery, highly recommend."
+ORD10571,2025-02-14,North,Electro Pro X1,Marketplace,4970.81,3,14912.43,10206.34,4706.09,5,"Average experience overall, no major issues."
+ORD10211,2025-02-15,Central,Electro Lite,Online,4608.53,3,13825.59,8759.58,5066.01,4,"Very disappointed, the product stopped working in a week."
+ORD10125,2025-02-16,North,Electro Pro X1,Marketplace,933.54,12,11202.48,6996.28,4206.2,5,"Absolutely love this product, works perfectly!"
+ORD10222,2025-02-16,Central,Electro Mini,Online,2539.45,9,22855.05,14469.19,8385.86,4,"Average experience overall, no major issues."
+ORD10564,2025-02-16,East,Electro Max,Retail Store,3731.69,2,7463.38,4240.98,3222.4,1,"It's decent for the price, nothing special."
+ORD10258,2025-02-17,Central,Electro Ultra,Partner,4385.73,1,4385.73,2668.14,1717.59,5,"Great quality and fast delivery, highly recommend."
+ORD10319,2025-02-17,North,Electro Lite,Marketplace,3652.81,6,21916.86,14063.87,7852.99,1,"Average experience overall, no major issues."
+ORD10460,2025-02-17,West,Electro Lite,Online,4535.36,11,49888.96,33916.83,15972.13,1,"Super easy to set up and use, very satisfied."
+ORD10124,2025-02-18,East,Electro Mini,Partner,3491.99,6,20951.94,15519.49,5432.45,1,"Packaging was fine, product works as described."
+ORD10148,2025-02-18,Central,Electro Mini,Partner,1632.98,11,17962.78,13344.23,4618.55,3,Delivery took a bit longer than expected.
+ORD10511,2025-02-18,Central,Electro Lite,Marketplace,2250.05,5,11250.25,8294.17,2956.08,5,"Absolutely love this product, works perfectly!"
+ORD10378,2025-02-19,West,Electro Lite,Partner,3762.34,9,33861.06,23790.23,10070.83,1,"Super easy to set up and use, very satisfied."
+ORD10292,2025-02-20,West,Electro Pro X1,Online,4681.45,3,14044.35,8963.91,5080.44,2,"Best purchase I made this year, five stars."
+ORD10489,2025-02-20,South,Electro Pro X1,Retail Store,4161.18,8,33289.44,23894.97,9394.47,3,"Super easy to set up and use, very satisfied."
+ORD10587,2025-02-20,Central,Electro Lite,Retail Store,3759.57,8,30076.56,18873.57,11202.99,1,"Very disappointed, the product stopped working in a week."
+ORD10361,2025-02-21,East,Electro Ultra,Partner,4449.52,5,22247.6,13940.54,8307.06,1,Amazing experience from order to delivery.
+ORD10073,2025-02-22,North,Electro Ultra,Partner,2611.29,8,20890.32,12913.17,7977.15,4,"Not worth the price, quality feels cheap."
+ORD10373,2025-02-22,North,Electro Ultra,Partner,3025.56,10,30255.6,20326.02,9929.58,4,"Great quality and fast delivery, highly recommend."
+ORD10419,2025-02-22,Central,Electro Ultra,Retail Store,3839.86,9,34558.74,21695.19,12863.55,1,The build quality exceeded my expectations.
+ORD10507,2025-02-22,East,Electro Max,Retail Store,3717.38,12,44608.56,24607.9,20000.66,4,"Absolutely love this product, works perfectly!"
+ORD10064,2025-02-24,West,Electro Max,Marketplace,3681.89,7,25773.23,15083.2,10690.03,5,The build quality exceeded my expectations.
+ORD10041,2025-02-25,Central,Electro Mini,Partner,3777.45,6,22664.7,14443.73,8220.97,4,"Very disappointed, the product stopped working in a week."
+ORD10322,2025-02-25,South,Electro Pro X1,Retail Store,2522.05,6,15132.3,9553.06,5579.24,4,"Excellent value for money, will buy again."
+ORD10411,2025-02-25,West,Electro Pro X1,Online,3973.65,8,31789.2,20392.06,11397.14,2,"Average experience overall, no major issues."
+ORD10560,2025-02-25,West,Electro Mini,Online,4449.01,4,17796.04,11633.99,6162.05,5,"Absolutely love this product, works perfectly!"
+ORD10162,2025-02-26,East,Electro Lite,Partner,1047.32,4,4189.28,2655.86,1533.42,1,"Packaging was fine, product works as described."
+ORD10163,2025-02-26,West,Electro Ultra,Online,3342.8,10,33428.0,20002.9,13425.1,1,"Best purchase I made this year, five stars."
+ORD10228,2025-02-27,North,Electro Mini,Online,1582.0,2,3164.0,1804.05,1359.95,2,"Absolutely love this product, works perfectly!"
+ORD10360,2025-02-27,West,Electro Lite,Retail Store,3048.67,10,30486.7,21391.77,9094.93,5,"Very disappointed, the product stopped working in a week."
+ORD10563,2025-02-27,South,Electro Ultra,Retail Store,2267.8,6,13606.8,8710.76,4896.04,4,"Excellent value for money, will buy again."
+ORD10074,2025-02-28,North,Electro Mini,Marketplace,832.37,11,9156.07,6292.88,2863.19,1,The build quality exceeded my expectations.
+ORD10264,2025-02-28,Central,Electro Lite,Retail Store,3566.71,9,32100.39,17828.02,14272.37,4,Delivery took a bit longer than expected.
+ORD10427,2025-02-28,East,Electro Mini,Retail Store,4569.23,10,45692.3,33525.42,12166.88,3,"Absolutely love this product, works perfectly!"
+ORD10112,2025-03-01,North,Electro Lite,Retail Store,2247.91,6,13487.46,9226.73,4260.73,4,"Average experience overall, no major issues."
+ORD10352,2025-03-01,East,Electro Mini,Marketplace,2699.94,11,29699.34,17908.73,11790.61,2,"Packaging was fine, product works as described."
+ORD10089,2025-03-02,South,Electro Mini,Partner,2788.92,5,13944.6,8828.3,5116.3,2,Amazing experience from order to delivery.
+ORD10296,2025-03-03,West,Electro Lite,Marketplace,817.73,7,5724.11,3250.53,2473.58,3,"Very disappointed, the product stopped working in a week."
+ORD10314,2025-03-03,Central,Electro Pro X1,Retail Store,1503.33,9,13529.97,10097.18,3432.79,4,"Very disappointed, the product stopped working in a week."
+ORD10357,2025-03-03,West,Electro Lite,Retail Store,4873.74,4,19494.96,11214.23,8280.73,2,"Best purchase I made this year, five stars."
+ORD10119,2025-03-06,West,Electro Ultra,Online,3854.49,8,30835.92,19724.35,11111.57,4,"Great quality and fast delivery, highly recommend."
+ORD10122,2025-03-06,East,Electro Ultra,Partner,2213.07,10,22130.7,14520.2,7610.5,1,"Best purchase I made this year, five stars."
+ORD10175,2025-03-06,North,Electro Lite,Partner,2128.68,10,21286.8,11845.62,9441.18,3,Amazing experience from order to delivery.
+ORD10016,2025-03-07,West,Electro Ultra,Retail Store,1691.75,10,16917.5,10736.31,6181.19,3,"Excellent value for money, will buy again."
+ORD10190,2025-03-08,East,Electro Ultra,Online,1935.02,8,15480.16,8893.42,6586.74,1,Customer support was very helpful and quick.
+ORD10576,2025-03-08,Central,Electro Ultra,Marketplace,2837.68,11,31214.48,20275.31,10939.17,2,The product arrived damaged and support was unresponsive.
+ORD10028,2025-03-09,East,Electro Mini,Partner,4679.58,2,9359.16,5164.97,4194.19,1,"Average experience overall, no major issues."
+ORD10462,2025-03-10,East,Electro Mini,Retail Store,4594.38,2,9188.76,5574.39,3614.37,3,"Delivery was delayed by two weeks, frustrating experience."
+ORD10168,2025-03-11,North,Electro Mini,Online,1819.49,1,1819.49,1288.6,530.89,3,"Not worth the price, quality feels cheap."
+ORD10280,2025-03-11,South,Electro Mini,Marketplace,2340.1,8,18720.8,11852.63,6868.17,2,"Delivery was delayed by two weeks, frustrating experience."
+ORD10287,2025-03-11,West,Electro Pro X1,Partner,4400.71,3,13202.13,9113.24,4088.89,3,Customer support was very helpful and quick.
+ORD10553,2025-03-11,West,Electro Lite,Retail Store,1927.73,9,17349.57,11391.59,5957.98,3,Delivery took a bit longer than expected.
+ORD10152,2025-03-12,South,Electro Pro X1,Partner,4298.93,2,8597.86,5601.83,2996.03,3,"Absolutely love this product, works perfectly!"
+ORD10242,2025-03-13,Central,Electro Mini,Retail Store,4625.05,9,41625.45,31138.53,10486.92,1,The product arrived damaged and support was unresponsive.
+ORD10452,2025-03-13,West,Electro Lite,Retail Store,845.9,11,9304.9,5640.28,3664.62,3,Customer support was very helpful and quick.
+ORD10270,2025-03-14,East,Electro Max,Partner,2548.0,4,10192.0,6667.84,3524.16,4,"Great quality and fast delivery, highly recommend."
+ORD10197,2025-03-15,South,Electro Ultra,Marketplace,2749.35,1,2749.35,1533.54,1215.81,5,"Packaging was fine, product works as described."
+ORD10457,2025-03-15,Central,Electro Lite,Partner,1253.75,11,13791.25,8530.36,5260.89,2,"Great quality and fast delivery, highly recommend."
+ORD10160,2025-03-16,South,Electro Pro X1,Partner,4627.28,8,37018.24,25513.5,11504.74,4,Amazing experience from order to delivery.
+ORD10554,2025-03-16,North,Electro Max,Marketplace,4824.38,5,24121.9,15404.27,8717.63,3,"Would not recommend, had a lot of issues."
+ORD10117,2025-03-17,Central,Electro Pro X1,Partner,4361.83,3,13085.49,9781.48,3304.01,1,Customer support was very helpful and quick.
+ORD10455,2025-03-17,North,Electro Lite,Partner,4650.01,9,41850.09,31038.02,10812.07,1,"Average experience overall, no major issues."
+ORD10092,2025-03-18,West,Electro Ultra,Marketplace,2052.06,9,18468.54,12975.53,5493.01,2,"Super easy to set up and use, very satisfied."
+ORD10142,2025-03-19,West,Electro Pro X1,Marketplace,2488.94,5,12444.7,8826.6,3618.1,5,"It's decent for the price, nothing special."
+ORD10555,2025-03-19,South,Electro Pro X1,Retail Store,1330.36,10,13303.6,8958.5,4345.1,2,"Average experience overall, no major issues."
+ORD10011,2025-03-20,South,Electro Mini,Online,2230.45,10,22304.5,16711.07,5593.43,1,"Absolutely love this product, works perfectly!"
+ORD10219,2025-03-20,West,Electro Ultra,Partner,2370.31,9,21332.79,15627.54,5705.25,2,Delivery took a bit longer than expected.
+ORD10480,2025-03-21,North,Electro Pro X1,Online,3540.15,11,38941.65,25254.94,13686.71,4,"Absolutely love this product, works perfectly!"
+ORD10030,2025-03-22,West,Electro Ultra,Partner,3251.55,11,35767.05,23455.61,12311.44,3,"Average experience overall, no major issues."
+ORD10038,2025-03-23,North,Electro Mini,Online,4362.67,4,17450.68,10294.41,7156.27,3,"Not worth the price, quality feels cheap."
+ORD10184,2025-03-24,East,Electro Lite,Partner,4762.67,9,42864.03,31247.24,11616.79,2,"Not worth the price, quality feels cheap."
+ORD10061,2025-03-25,East,Electro Pro X1,Online,4678.99,10,46789.9,32073.05,14716.85,2,"Delivery was delayed by two weeks, frustrating experience."
+ORD10504,2025-03-25,West,Electro Mini,Retail Store,1682.41,7,11776.87,7950.15,3826.72,3,The build quality exceeded my expectations.
+ORD10056,2025-03-26,West,Electro Lite,Online,4580.18,10,45801.8,30361.02,15440.78,2,"Best purchase I made this year, five stars."
+ORD10279,2025-03-27,West,Electro Max,Retail Store,1340.94,8,10727.52,7229.08,3498.44,4,"Very disappointed, the product stopped working in a week."
+ORD10562,2025-03-27,West,Electro Max,Online,3603.79,3,10811.37,6948.64,3862.73,5,"The product is okay, does what it says."
+ORD10362,2025-03-30,East,Electro Mini,Retail Store,3281.1,11,36092.1,24857.79,11234.31,2,"Super easy to set up and use, very satisfied."
+ORD10413,2025-03-30,South,Electro Pro X1,Marketplace,3457.85,10,34578.5,25122.63,9455.87,4,"Best purchase I made this year, five stars."
+ORD10422,2025-03-30,Central,Electro Pro X1,Marketplace,681.85,5,3409.25,2254.6,1154.65,1,The build quality exceeded my expectations.
+ORD10215,2025-03-31,Central,Electro Mini,Marketplace,2817.76,2,5635.52,3551.32,2084.2,4,Customer support was very helpful and quick.
+ORD10325,2025-03-31,North,Electro Mini,Marketplace,3000.79,9,27007.11,16203.47,10803.64,1,Customer support was very helpful and quick.
+ORD10341,2025-03-31,Central,Electro Ultra,Partner,1503.57,10,15035.7,10718.81,4316.89,2,The build quality exceeded my expectations.
+ORD10037,2025-04-01,West,Electro Pro X1,Retail Store,3813.54,6,22881.24,16165.08,6716.16,3,"Excellent value for money, will buy again."
+ORD10141,2025-04-01,West,Electro Mini,Marketplace,3564.1,10,35641.0,24185.92,11455.08,3,"Not worth the price, quality feels cheap."
+ORD10342,2025-04-01,North,Electro Ultra,Marketplace,4327.41,10,43274.1,24081.02,19193.08,2,"Average experience overall, no major issues."
+ORD10013,2025-04-02,Central,Electro Pro X1,Partner,4286.51,9,38578.59,25916.87,12661.72,5,Customer support was very helpful and quick.
+ORD10225,2025-04-03,South,Electro Mini,Partner,4966.85,7,34767.95,22241.32,12526.63,4,"Delivery was delayed by two weeks, frustrating experience."
+ORD10398,2025-04-04,North,Electro Mini,Marketplace,4829.39,5,24146.95,17316.78,6830.17,4,"Packaging was fine, product works as described."
+ORD10557,2025-04-05,West,Electro Mini,Marketplace,1117.81,4,4471.24,2661.53,1809.71,3,"Absolutely love this product, works perfectly!"
+ORD10570,2025-04-05,South,Electro Pro X1,Partner,664.24,1,664.24,453.94,210.3,3,"Not worth the price, quality feels cheap."
+ORD10177,2025-04-06,West,Electro Ultra,Marketplace,4609.94,2,9219.88,5553.64,3666.24,2,Amazing experience from order to delivery.
+ORD10375,2025-04-07,South,Electro Ultra,Retail Store,4547.59,10,45475.9,28687.09,16788.81,1,Customer support was very helpful and quick.
+ORD10463,2025-04-07,North,Electro Pro X1,Online,2837.93,7,19865.51,13526.61,6338.9,4,"It's decent for the price, nothing special."
+ORD10020,2025-04-08,North,Electro Pro X1,Marketplace,2093.34,7,14653.38,9428.06,5225.32,1,"The product is okay, does what it says."
+ORD10192,2025-04-08,South,Electro Mini,Marketplace,2743.42,5,13717.1,8908.9,4808.2,5,"Best purchase I made this year, five stars."
+ORD10385,2025-04-08,North,Electro Pro X1,Retail Store,1517.2,6,9103.2,5574.97,3528.23,2,The build quality exceeded my expectations.
+ORD10005,2025-04-09,North,Electro Pro X1,Retail Store,3977.81,2,7955.62,5736.51,2219.11,3,"Delivery was delayed by two weeks, frustrating experience."
+ORD10516,2025-04-09,North,Electro Mini,Partner,3758.8,5,18794.0,13714.59,5079.41,5,Amazing experience from order to delivery.
+ORD10140,2025-04-10,East,Electro Max,Retail Store,1562.21,3,4686.63,2817.57,1869.06,1,Customer support was very helpful and quick.
+ORD10580,2025-04-10,East,Electro Max,Marketplace,4621.73,1,4621.73,3138.76,1482.97,5,Amazing experience from order to delivery.
+ORD10545,2025-04-13,Central,Electro Max,Online,2591.32,1,2591.32,1459.74,1131.58,1,"It's decent for the price, nothing special."
+ORD10393,2025-04-14,East,Electro Mini,Partner,1220.68,9,10986.12,7132.97,3853.15,3,Amazing experience from order to delivery.
+ORD10087,2025-04-15,East,Electro Ultra,Retail Store,4673.53,8,37388.24,27150.19,10238.05,5,"Absolutely love this product, works perfectly!"
+ORD10189,2025-04-15,East,Electro Ultra,Retail Store,1905.62,12,22867.44,14037.48,8829.96,4,"Not worth the price, quality feels cheap."
+ORD10234,2025-04-15,East,Electro Pro X1,Marketplace,4311.1,2,8622.2,5665.88,2956.32,3,"Very disappointed, the product stopped working in a week."
+ORD10431,2025-04-16,Central,Electro Mini,Online,3860.01,3,11580.03,6424.03,5156.0,1,"The product is okay, does what it says."
+ORD10032,2025-04-18,East,Electro Lite,Partner,2773.34,5,13866.7,10137.49,3729.21,4,"Very disappointed, the product stopped working in a week."
+ORD10036,2025-04-18,South,Electro Pro X1,Partner,4009.52,7,28066.64,20903.12,7163.52,2,Delivery took a bit longer than expected.
+ORD10383,2025-04-18,South,Electro Ultra,Retail Store,2702.1,2,5404.2,3112.18,2292.02,4,"Best purchase I made this year, five stars."
+ORD10496,2025-04-18,South,Electro Mini,Online,928.99,8,7431.92,4902.74,2529.18,5,"Best purchase I made this year, five stars."
+ORD10574,2025-04-18,South,Electro Ultra,Online,990.86,12,11890.32,8868.63,3021.69,4,"Great quality and fast delivery, highly recommend."
+ORD10467,2025-04-20,Central,Electro Mini,Partner,4102.84,10,41028.4,28285.45,12742.95,4,Delivery took a bit longer than expected.
+ORD10071,2025-04-21,West,Electro Max,Partner,4911.3,4,19645.2,11968.82,7676.38,1,The build quality exceeded my expectations.
+ORD10324,2025-04-21,East,Electro Lite,Online,3699.21,6,22195.26,13966.34,8228.92,3,The build quality exceeded my expectations.
+ORD10114,2025-04-22,West,Electro Mini,Retail Store,4348.53,2,8697.06,6489.62,2207.44,1,"Super easy to set up and use, very satisfied."
+ORD10508,2025-04-22,East,Electro Mini,Partner,4034.76,8,32278.08,24195.41,8082.67,3,"Absolutely love this product, works perfectly!"
+ORD10008,2025-04-23,East,Electro Pro X1,Retail Store,4197.11,6,25182.66,15870.94,9311.72,2,"Super easy to set up and use, very satisfied."
+ORD10018,2025-04-23,North,Electro Pro X1,Online,1529.24,1,1529.24,1104.0,425.24,3,"Excellent value for money, will buy again."
+ORD10049,2025-04-23,South,Electro Ultra,Marketplace,724.98,4,2899.92,2127.07,772.85,4,Customer support was very helpful and quick.
+ORD10335,2025-04-23,Central,Electro Mini,Partner,4707.43,3,14122.29,8264.65,5857.64,5,"It's decent for the price, nothing special."
+ORD10377,2025-04-24,Central,Electro Mini,Partner,2781.92,3,8345.76,5993.32,2352.44,3,Customer service was slow and unhelpful.
+ORD10379,2025-04-24,East,Electro Lite,Partner,2391.13,6,14346.78,8957.22,5389.56,1,"Packaging was fine, product works as described."
+ORD10482,2025-04-24,Central,Electro Lite,Online,2864.81,7,20053.67,12947.93,7105.74,4,"Super easy to set up and use, very satisfied."
+ORD10039,2025-04-27,South,Electro Pro X1,Retail Store,2292.1,5,11460.5,8284.46,3176.04,3,"Not worth the price, quality feels cheap."
+ORD10201,2025-04-27,North,Electro Ultra,Marketplace,1266.3,11,13929.3,9670.23,4259.07,2,"Packaging was fine, product works as described."
+ORD10364,2025-04-27,South,Electro Max,Marketplace,3982.14,6,23892.84,14428.5,9464.34,2,"Great quality and fast delivery, highly recommend."
+ORD10082,2025-04-28,Central,Electro Ultra,Online,4997.08,11,54967.88,39262.69,15705.19,4,Delivery took a bit longer than expected.
+ORD10053,2025-04-29,West,Electro Lite,Retail Store,788.03,7,5516.21,3398.96,2117.25,2,"Absolutely love this product, works perfectly!"
+ORD10525,2025-04-29,Central,Electro Mini,Retail Store,1368.04,11,15048.44,9025.34,6023.1,5,Delivery took a bit longer than expected.
+ORD10595,2025-04-29,South,Electro Lite,Partner,4606.88,7,32248.16,18919.05,13329.11,3,"Not worth the price, quality feels cheap."
+ORD10047,2025-05-01,East,Electro Lite,Retail Store,1162.09,1,1162.09,696.06,466.03,4,"Great quality and fast delivery, highly recommend."
+ORD10394,2025-05-01,North,Electro Pro X1,Online,4579.96,10,45799.6,31317.97,14481.63,5,"Great quality and fast delivery, highly recommend."
+ORD10405,2025-05-01,North,Electro Mini,Marketplace,4104.68,8,32837.44,18638.66,14198.78,1,"Super easy to set up and use, very satisfied."
+ORD10513,2025-05-01,West,Electro Max,Online,1252.12,5,6260.6,4175.44,2085.16,1,"Excellent value for money, will buy again."
+ORD10549,2025-05-01,Central,Electro Max,Online,3315.07,7,23205.49,16895.46,6310.03,5,"Very disappointed, the product stopped working in a week."
+ORD10088,2025-05-03,South,Electro Max,Online,2984.13,2,5968.26,3550.76,2417.5,4,"Very disappointed, the product stopped working in a week."
+ORD10237,2025-05-05,Central,Electro Lite,Marketplace,4617.07,9,41553.63,25527.35,16026.28,5,Amazing experience from order to delivery.
+ORD10259,2025-05-05,Central,Electro Ultra,Retail Store,3582.92,3,10748.76,6210.29,4538.47,2,Amazing experience from order to delivery.
+ORD10316,2025-05-05,West,Electro Max,Marketplace,4989.04,4,19956.16,13899.32,6056.84,2,"Excellent value for money, will buy again."
+ORD10539,2025-05-05,North,Electro Max,Marketplace,1954.35,10,19543.5,11099.12,8444.38,3,"Packaging was fine, product works as described."
+ORD10288,2025-05-07,West,Electro Mini,Retail Store,3097.41,5,15487.05,10462.47,5024.58,1,"Great quality and fast delivery, highly recommend."
+ORD10559,2025-05-07,West,Electro Mini,Online,3234.68,7,22642.76,15714.99,6927.77,5,"Absolutely love this product, works perfectly!"
+ORD10022,2025-05-08,North,Electro Mini,Online,726.65,9,6539.85,4690.42,1849.43,2,Customer service was slow and unhelpful.
+ORD10075,2025-05-08,North,Electro Ultra,Marketplace,3227.43,10,32274.3,19207.64,13066.66,4,Amazing experience from order to delivery.
+ORD10532,2025-05-08,South,Electro Max,Partner,912.57,7,6387.99,4240.43,2147.56,3,"Great quality and fast delivery, highly recommend."
+ORD10451,2025-05-09,West,Electro Lite,Marketplace,2087.04,6,12522.24,8106.55,4415.69,5,"Absolutely love this product, works perfectly!"
+ORD10101,2025-05-11,North,Electro Mini,Partner,3548.25,3,10644.75,6011.86,4632.89,3,The product arrived damaged and support was unresponsive.
+ORD10135,2025-05-11,East,Electro Max,Online,533.78,12,6405.36,4074.65,2330.71,5,"Excellent value for money, will buy again."
+ORD10410,2025-05-11,Central,Electro Lite,Retail Store,1042.36,7,7296.52,4327.7,2968.82,3,Customer service was slow and unhelpful.
+ORD10067,2025-05-13,East,Electro Max,Partner,3000.06,9,27000.54,19969.94,7030.6,4,"Best purchase I made this year, five stars."
+ORD10321,2025-05-14,East,Electro Mini,Partner,1930.26,5,9651.3,5759.15,3892.15,5,Customer service was slow and unhelpful.
+ORD10077,2025-05-16,North,Electro Lite,Retail Store,1281.16,2,2562.32,1489.49,1072.83,3,Amazing experience from order to delivery.
+ORD10247,2025-05-17,West,Electro Pro X1,Partner,4815.84,8,38526.72,25543.23,12983.49,3,Customer service was slow and unhelpful.
+ORD10524,2025-05-17,Central,Electro Pro X1,Online,4254.05,2,8508.1,6286.81,2221.29,1,"Very disappointed, the product stopped working in a week."
+ORD10133,2025-05-20,South,Electro Ultra,Online,2052.28,2,4104.56,2490.03,1614.53,5,"Packaging was fine, product works as described."
+ORD10170,2025-05-20,North,Electro Max,Marketplace,4501.69,12,54020.28,34462.09,19558.19,2,"Not worth the price, quality feels cheap."
+ORD10584,2025-05-20,West,Electro Pro X1,Marketplace,4445.72,6,26674.32,17081.73,9592.59,5,Customer service was slow and unhelpful.
+ORD10590,2025-05-20,South,Electro Lite,Partner,1014.07,10,10140.7,6712.38,3428.32,5,"Super easy to set up and use, very satisfied."
+ORD10052,2025-05-21,West,Electro Pro X1,Partner,1554.22,6,9325.32,5725.2,3600.12,2,Customer support was very helpful and quick.
+ORD10231,2025-05-21,North,Electro Ultra,Retail Store,3315.97,7,23211.79,15346.94,7864.85,4,"Super easy to set up and use, very satisfied."
+ORD10033,2025-05-22,North,Electro Pro X1,Partner,3969.04,11,43659.44,32568.18,11091.26,5,Amazing experience from order to delivery.
+ORD10465,2025-05-22,West,Electro Lite,Marketplace,2983.47,9,26851.23,17359.15,9492.08,3,Amazing experience from order to delivery.
+ORD10003,2025-05-23,South,Electro Lite,Partner,958.95,7,6712.65,3821.8,2890.85,3,The product arrived damaged and support was unresponsive.
+ORD10331,2025-05-24,West,Electro Lite,Marketplace,1396.56,9,12569.04,7539.28,5029.76,1,The product arrived damaged and support was unresponsive.
+ORD10486,2025-05-24,West,Electro Lite,Retail Store,4905.73,11,53963.03,32146.5,21816.53,2,The build quality exceeded my expectations.
+ORD10550,2025-05-24,South,Electro Lite,Partner,4536.29,11,49899.19,28814.39,21084.8,5,"Average experience overall, no major issues."
+ORD10147,2025-05-25,West,Electro Mini,Partner,3554.04,1,3554.04,2515.71,1038.33,3,"The product is okay, does what it says."
+ORD10156,2025-05-25,West,Electro Ultra,Marketplace,4847.21,4,19388.84,13770.96,5617.88,1,The build quality exceeded my expectations.
+ORD10315,2025-05-25,East,Electro Max,Online,2987.91,1,2987.91,1863.81,1124.1,5,The build quality exceeded my expectations.
+ORD10194,2025-05-27,Central,Electro Pro X1,Online,2438.17,5,12190.85,8478.76,3712.09,1,"It's decent for the price, nothing special."
+ORD10417,2025-05-27,West,Electro Pro X1,Online,612.72,3,1838.16,1030.5,807.66,2,The build quality exceeded my expectations.
+ORD10418,2025-05-27,East,Electro Lite,Online,3606.68,5,18033.4,10654.14,7379.26,4,"Super easy to set up and use, very satisfied."
+ORD10502,2025-05-27,West,Electro Ultra,Online,3593.96,8,28751.68,21258.75,7492.93,4,"Absolutely love this product, works perfectly!"
+ORD10396,2025-05-29,East,Electro Max,Marketplace,3822.43,2,7644.86,5506.2,2138.66,2,"Very disappointed, the product stopped working in a week."
+ORD10265,2025-05-30,North,Electro Mini,Marketplace,1125.31,5,5626.55,3366.95,2259.6,4,"Packaging was fine, product works as described."
+ORD10503,2025-05-30,Central,Electro Lite,Online,2965.95,4,11863.8,7502.04,4361.76,2,"Packaging was fine, product works as described."
+ORD10172,2025-05-31,East,Electro Pro X1,Online,1974.64,5,9873.2,6035.48,3837.72,2,"Packaging was fine, product works as described."
+ORD10517,2025-05-31,Central,Electro Mini,Retail Store,3049.16,9,27442.44,17001.5,10440.94,5,"It's decent for the price, nothing special."
+ORD10076,2025-06-02,Central,Electro Mini,Partner,3057.83,1,3057.83,2054.64,1003.19,2,Delivery took a bit longer than expected.
+ORD10350,2025-06-02,South,Electro Pro X1,Online,2267.06,9,20403.54,14649.15,5754.39,1,"Super easy to set up and use, very satisfied."
+ORD10381,2025-06-02,West,Electro Pro X1,Retail Store,1117.14,4,4468.56,2763.96,1704.6,2,"Delivery was delayed by two weeks, frustrating experience."
+ORD10233,2025-06-03,South,Electro Mini,Online,3029.74,7,21208.18,14028.31,7179.87,3,"Excellent value for money, will buy again."
+ORD10356,2025-06-03,North,Electro Mini,Online,2758.46,9,24826.14,17628.8,7197.34,2,"Average experience overall, no major issues."
+ORD10585,2025-06-04,South,Electro Pro X1,Partner,4031.25,4,16125.0,11814.32,4310.68,4,"Absolutely love this product, works perfectly!"
+ORD10323,2025-06-07,West,Electro Max,Online,905.89,11,9964.79,6086.92,3877.87,1,"Average experience overall, no major issues."
+ORD10466,2025-06-07,Central,Electro Max,Marketplace,3810.02,11,41910.22,24048.8,17861.42,1,Customer support was very helpful and quick.
+ORD10044,2025-06-08,West,Electro Max,Marketplace,3636.44,9,32727.96,18833.55,13894.41,2,"Best purchase I made this year, five stars."
+ORD10337,2025-06-08,South,Electro Mini,Online,905.16,4,3620.64,2427.03,1193.61,1,Amazing experience from order to delivery.
+ORD10366,2025-06-09,Central,Electro Mini,Retail Store,4011.32,9,36101.88,26205.15,9896.73,2,"Excellent value for money, will buy again."
+ORD10588,2025-06-09,North,Electro Ultra,Online,1998.8,1,1998.8,1140.56,858.24,1,"It's decent for the price, nothing special."
+ORD10442,2025-06-10,South,Electro Lite,Marketplace,1744.06,6,10464.36,6036.48,4427.88,4,"Packaging was fine, product works as described."
+ORD10251,2025-06-11,North,Electro Lite,Retail Store,3884.15,12,46609.8,33287.81,13321.99,2,"Not worth the price, quality feels cheap."
+ORD10382,2025-06-11,South,Electro Pro X1,Marketplace,1995.83,3,5987.49,3668.43,2319.06,3,Amazing experience from order to delivery.
+ORD10477,2025-06-11,West,Electro Max,Online,3652.68,5,18263.4,10951.68,7311.72,1,"Super easy to set up and use, very satisfied."
+ORD10303,2025-06-12,South,Electro Mini,Marketplace,2143.36,11,23576.96,13782.01,9794.95,1,"Great quality and fast delivery, highly recommend."
+ORD10230,2025-06-13,Central,Electro Ultra,Partner,1565.07,3,4695.21,3507.98,1187.23,3,"Best purchase I made this year, five stars."
+ORD10239,2025-06-13,South,Electro Max,Partner,2361.69,10,23616.9,17070.7,6546.2,3,"The product is okay, does what it says."
+ORD10333,2025-06-13,Central,Electro Lite,Online,4529.94,5,22649.7,12722.75,9926.95,3,The product arrived damaged and support was unresponsive.
+ORD10591,2025-06-13,East,Electro Lite,Partner,3082.37,3,9247.11,5217.67,4029.44,5,"It's decent for the price, nothing special."
+ORD10216,2025-06-15,South,Electro Pro X1,Partner,2225.08,8,17800.64,12473.82,5326.82,5,"Not worth the price, quality feels cheap."
+ORD10254,2025-06-17,North,Electro Max,Marketplace,2706.72,6,16240.32,10728.48,5511.84,5,Customer support was very helpful and quick.
+ORD10214,2025-06-19,South,Electro Mini,Partner,3732.69,1,3732.69,2602.89,1129.8,2,"Average experience overall, no major issues."
+ORD10328,2025-06-19,North,Electro Pro X1,Marketplace,726.87,10,7268.7,4627.48,2641.22,1,"Packaging was fine, product works as described."
+ORD10338,2025-06-19,Central,Electro Lite,Retail Store,2032.42,3,6097.26,4473.9,1623.36,1,"Not worth the price, quality feels cheap."
+ORD10423,2025-06-19,West,Electro Lite,Online,1190.67,6,7144.02,4782.04,2361.98,3,"Average experience overall, no major issues."
+ORD10426,2025-06-19,East,Electro Max,Retail Store,4775.39,10,47753.9,31331.32,16422.58,1,"Would not recommend, had a lot of issues."
+ORD10116,2025-06-20,South,Electro Lite,Retail Store,807.75,9,7269.75,4299.56,2970.19,3,"Excellent value for money, will buy again."
+ORD10581,2025-06-21,West,Electro Mini,Online,4256.98,5,21284.9,14111.64,7173.26,5,"Average experience overall, no major issues."
+ORD10199,2025-06-22,Central,Electro Ultra,Marketplace,3688.33,5,18441.65,11894.47,6547.18,1,"Super easy to set up and use, very satisfied."
+ORD10291,2025-06-22,Central,Electro Ultra,Retail Store,3046.64,8,24373.12,17247.9,7125.22,1,"Very disappointed, the product stopped working in a week."
+ORD10409,2025-06-24,East,Electro Max,Partner,3658.43,1,3658.43,2668.37,990.06,1,"Best purchase I made this year, five stars."
+ORD10599,2025-06-24,South,Electro Ultra,Marketplace,4028.41,7,28198.87,18708.32,9490.55,2,"Excellent value for money, will buy again."
+ORD10207,2025-06-26,South,Electro Max,Online,1793.34,12,21520.08,12176.19,9343.89,3,"Would not recommend, had a lot of issues."
+ORD10224,2025-06-26,North,Electro Ultra,Online,4704.62,2,9409.24,7030.84,2378.4,4,The build quality exceeded my expectations.
+ORD10084,2025-06-28,West,Electro Max,Partner,3514.6,3,10543.8,6494.57,4049.23,4,"It's decent for the price, nothing special."
+ORD10540,2025-06-28,South,Electro Max,Partner,3171.45,1,3171.45,2232.5,938.95,5,"Super easy to set up and use, very satisfied."
+ORD10286,2025-06-29,Central,Electro Max,Retail Store,1955.44,12,23465.28,14279.26,9186.02,1,"Average experience overall, no major issues."
+ORD10440,2025-07-02,South,Electro Lite,Online,1782.12,2,3564.24,2601.98,962.26,3,Amazing experience from order to delivery.
+ORD10448,2025-07-03,North,Electro Lite,Marketplace,1541.87,5,7709.35,4809.76,2899.59,5,"Excellent value for money, will buy again."
+ORD10449,2025-07-04,West,Electro Mini,Marketplace,4465.98,1,4465.98,3332.15,1133.83,3,The build quality exceeded my expectations.
+ORD10490,2025-07-04,East,Electro Ultra,Partner,2047.63,7,14333.41,8230.92,6102.49,2,The product arrived damaged and support was unresponsive.
+ORD10180,2025-07-05,Central,Electro Lite,Online,4932.1,3,14796.3,8838.53,5957.77,5,"Super easy to set up and use, very satisfied."
+ORD10464,2025-07-05,North,Electro Lite,Marketplace,3431.09,5,17155.45,10332.05,6823.4,5,"Super easy to set up and use, very satisfied."
+ORD10043,2025-07-06,West,Electro Pro X1,Partner,3303.2,11,36335.2,26146.92,10188.28,5,"It's decent for the price, nothing special."
+ORD10275,2025-07-07,East,Electro Lite,Marketplace,1011.8,11,11129.8,8041.58,3088.22,5,"Super easy to set up and use, very satisfied."
+ORD10501,2025-07-07,West,Electro Max,Retail Store,1865.08,1,1865.08,1221.0,644.08,3,Delivery took a bit longer than expected.
+ORD10297,2025-07-08,East,Electro Lite,Marketplace,3979.57,3,11938.71,8098.21,3840.5,5,"The product is okay, does what it says."
+ORD10353,2025-07-09,West,Electro Max,Retail Store,2504.99,5,12524.95,7990.27,4534.68,5,The build quality exceeded my expectations.
+ORD10176,2025-07-10,West,Electro Pro X1,Retail Store,2881.57,7,20170.99,12362.34,7808.65,1,"Great quality and fast delivery, highly recommend."
+ORD10481,2025-07-10,Central,Electro Max,Marketplace,4540.55,10,45405.5,32862.4,12543.1,4,The build quality exceeded my expectations.
+ORD10099,2025-07-11,West,Electro Lite,Retail Store,2889.25,10,28892.5,19830.66,9061.84,1,Customer support was very helpful and quick.
+ORD10269,2025-07-11,West,Electro Mini,Retail Store,2051.35,1,2051.35,1326.31,725.04,1,"Great quality and fast delivery, highly recommend."
+ORD10204,2025-07-12,East,Electro Lite,Marketplace,4603.56,6,27621.36,18209.51,9411.85,5,"It's decent for the price, nothing special."
+ORD10583,2025-07-12,Central,Electro Lite,Marketplace,1342.21,2,2684.42,1940.62,743.8,1,"It's decent for the price, nothing special."
+ORD10235,2025-07-13,Central,Electro Ultra,Online,4430.29,4,17721.16,12598.51,5122.65,2,"Average experience overall, no major issues."
+ORD10458,2025-07-13,West,Electro Lite,Online,573.53,9,5161.77,3726.38,1435.39,2,"Best purchase I made this year, five stars."
+ORD10103,2025-07-15,Central,Electro Max,Partner,4966.11,5,24830.55,13765.76,11064.79,3,"Delivery was delayed by two weeks, frustrating experience."
+ORD10110,2025-07-15,East,Electro Pro X1,Retail Store,2620.65,10,26206.5,19048.12,7158.38,2,"Average experience overall, no major issues."
+ORD10329,2025-07-15,West,Electro Lite,Partner,1465.22,3,4395.66,2659.36,1736.3,1,Customer support was very helpful and quick.
+ORD10332,2025-07-15,East,Electro Mini,Marketplace,2047.15,10,20471.5,13316.27,7155.23,1,Customer support was very helpful and quick.
+ORD10420,2025-07-15,West,Electro Mini,Partner,4845.25,1,4845.25,2677.45,2167.8,2,Amazing experience from order to delivery.
+ORD10428,2025-07-15,North,Electro Mini,Partner,2930.07,5,14650.35,8130.08,6520.27,5,"Super easy to set up and use, very satisfied."
+ORD10370,2025-07-17,North,Electro Lite,Retail Store,4356.0,11,47916.0,28511.09,19404.91,5,"Best purchase I made this year, five stars."
+ORD10276,2025-07-18,Central,Electro Mini,Online,2064.66,8,16517.28,11123.93,5393.35,3,"Would not recommend, had a lot of issues."
+ORD10278,2025-07-18,West,Electro Ultra,Retail Store,3085.63,7,21599.41,12682.11,8917.3,5,Delivery took a bit longer than expected.
+ORD10561,2025-07-18,Central,Electro Pro X1,Retail Store,1809.31,7,12665.17,9206.05,3459.12,4,"It's decent for the price, nothing special."
+ORD10055,2025-07-19,West,Electro Ultra,Retail Store,2696.03,5,13480.15,8589.11,4891.04,4,"Super easy to set up and use, very satisfied."
+ORD10256,2025-07-19,East,Electro Max,Online,910.84,5,4554.2,2909.89,1644.31,2,"The product is okay, does what it says."
+ORD10446,2025-07-20,South,Electro Ultra,Partner,1101.47,9,9913.23,6464.24,3448.99,2,"Absolutely love this product, works perfectly!"
+ORD10593,2025-07-20,South,Electro Ultra,Marketplace,3272.42,5,16362.1,10086.69,6275.41,4,"Great quality and fast delivery, highly recommend."
+ORD10139,2025-07-22,East,Electro Max,Retail Store,1997.81,3,5993.43,3387.94,2605.49,5,"Average experience overall, no major issues."
+ORD10435,2025-07-22,North,Electro Mini,Retail Store,2899.6,3,8698.8,6083.51,2615.29,3,"Average experience overall, no major issues."
+ORD10115,2025-07-23,East,Electro Lite,Online,4769.55,8,38156.4,21685.61,16470.79,1,"Absolutely love this product, works perfectly!"
+ORD10263,2025-07-23,East,Electro Max,Marketplace,4853.93,4,19415.72,11944.11,7471.61,3,"Best purchase I made this year, five stars."
+ORD10359,2025-07-23,Central,Electro Max,Partner,2837.6,1,2837.6,2007.06,830.54,4,"Average experience overall, no major issues."
+ORD10368,2025-07-23,North,Electro Pro X1,Retail Store,2175.1,10,21751.0,13903.69,7847.31,5,"Delivery was delayed by two weeks, frustrating experience."
+ORD10017,2025-07-24,East,Electro Mini,Marketplace,1043.52,4,4174.08,2349.19,1824.89,5,"Excellent value for money, will buy again."
+ORD10195,2025-07-25,North,Electro Ultra,Retail Store,2130.36,5,10651.8,6015.14,4636.66,5,The build quality exceeded my expectations.
+ORD10021,2025-07-26,East,Electro Pro X1,Retail Store,1361.16,9,12250.44,7836.88,4413.56,4,The build quality exceeded my expectations.
+ORD10289,2025-07-26,Central,Electro Max,Partner,2545.13,8,20361.04,12531.36,7829.68,4,"Great quality and fast delivery, highly recommend."
+ORD10445,2025-07-27,Central,Electro Lite,Online,2981.17,9,26830.53,19554.01,7276.52,3,Customer support was very helpful and quick.
+ORD10023,2025-07-28,West,Electro Mini,Retail Store,4389.93,1,4389.93,2559.01,1830.92,3,"Best purchase I made this year, five stars."
+ORD10182,2025-07-30,West,Electro Ultra,Online,1062.97,6,6377.82,4327.14,2050.68,2,"Super easy to set up and use, very satisfied."
+ORD10438,2025-07-31,Central,Electro Lite,Retail Store,1326.97,10,13269.7,9513.71,3755.99,5,Customer support was very helpful and quick.
+ORD10558,2025-07-31,South,Electro Lite,Retail Store,796.61,8,6372.88,4610.31,1762.57,4,"Super easy to set up and use, very satisfied."
+ORD10048,2025-08-01,Central,Electro Lite,Marketplace,2723.7,4,10894.8,6313.69,4581.11,4,"The product is okay, does what it says."
+ORD10091,2025-08-01,East,Electro Ultra,Partner,4191.47,5,20957.35,14569.76,6387.59,4,The product arrived damaged and support was unresponsive.
+ORD10107,2025-08-01,South,Electro Lite,Retail Store,4038.31,6,24229.86,15898.92,8330.94,3,Customer service was slow and unhelpful.
+ORD10305,2025-08-01,West,Electro Mini,Online,3381.42,9,30432.78,20487.63,9945.15,1,The build quality exceeded my expectations.
+ORD10578,2025-08-01,West,Electro Pro X1,Partner,2072.43,11,22796.73,13506.32,9290.41,3,"It's decent for the price, nothing special."
+ORD10200,2025-08-02,Central,Electro Max,Online,3185.09,5,15925.45,11839.2,4086.25,5,"Average experience overall, no major issues."
+ORD10002,2025-08-03,South,Electro Mini,Partner,4141.44,1,4141.44,2906.3,1235.14,3,"Best purchase I made this year, five stars."
+ORD10027,2025-08-03,Central,Electro Ultra,Partner,4705.18,4,18820.72,12872.34,5948.38,4,The build quality exceeded my expectations.
+ORD10131,2025-08-03,West,Electro Max,Retail Store,2164.24,12,25970.88,15968.89,10001.99,1,The product arrived damaged and support was unresponsive.
+ORD10054,2025-08-04,West,Electro Ultra,Online,4354.29,10,43542.9,27261.17,16281.73,3,"Super easy to set up and use, very satisfied."
+ORD10058,2025-08-04,East,Electro Pro X1,Marketplace,586.22,9,5275.98,2956.75,2319.23,1,Customer service was slow and unhelpful.
+ORD10391,2025-08-04,North,Electro Ultra,Partner,3301.59,12,39619.08,22877.35,16741.73,5,"Very disappointed, the product stopped working in a week."
+ORD10372,2025-08-05,West,Electro Max,Marketplace,1632.99,8,13063.92,7974.6,5089.32,5,"Best purchase I made this year, five stars."
+ORD10351,2025-08-07,North,Electro Max,Marketplace,1397.54,1,1397.54,826.49,571.05,4,"The product is okay, does what it says."
+ORD10573,2025-08-07,Central,Electro Pro X1,Partner,2617.68,2,5235.36,3606.76,1628.6,5,"Best purchase I made this year, five stars."
+ORD10010,2025-08-08,Central,Electro Mini,Partner,1485.94,3,4457.82,2906.08,1551.74,1,"Absolutely love this product, works perfectly!"
+ORD10300,2025-08-08,East,Electro Lite,Retail Store,1745.35,2,3490.7,2093.14,1397.56,3,"Average experience overall, no major issues."
+ORD10310,2025-08-08,East,Electro Ultra,Online,1682.27,10,16822.7,11363.84,5458.86,1,"Super easy to set up and use, very satisfied."
+ORD10384,2025-08-08,West,Electro Mini,Online,668.76,4,2675.04,1862.18,812.86,5,"Not worth the price, quality feels cheap."
+ORD10500,2025-08-11,Central,Electro Ultra,Partner,4589.15,8,36713.2,24154.85,12558.35,3,"Delivery was delayed by two weeks, frustrating experience."
+ORD10262,2025-08-14,East,Electro Mini,Retail Store,1850.96,10,18509.6,13687.03,4822.57,2,"Super easy to set up and use, very satisfied."
+ORD10046,2025-08-15,West,Electro Lite,Marketplace,4070.81,12,48849.72,28525.22,20324.5,1,"Super easy to set up and use, very satisfied."
+ORD10365,2025-08-15,South,Electro Mini,Marketplace,3916.72,6,23500.32,16784.01,6716.31,1,Customer support was very helpful and quick.
+ORD10541,2025-08-15,Central,Electro Lite,Marketplace,700.95,4,2803.8,1654.07,1149.73,1,"Great quality and fast delivery, highly recommend."
+ORD10390,2025-08-16,West,Electro Pro X1,Partner,2633.78,3,7901.34,4670.47,3230.87,3,"The product is okay, does what it says."
+ORD10592,2025-08-16,North,Electro Lite,Online,2617.31,11,28790.41,16125.26,12665.15,4,"Great quality and fast delivery, highly recommend."
+ORD10443,2025-08-17,East,Electro Max,Marketplace,2981.52,3,8944.56,6074.34,2870.22,2,The build quality exceeded my expectations.
+ORD10066,2025-08-19,South,Electro Mini,Marketplace,2012.78,8,16102.24,11596.68,4505.56,3,"Excellent value for money, will buy again."
+ORD10158,2025-08-19,Central,Electro Lite,Marketplace,911.71,4,3646.84,2601.44,1045.4,4,"Very disappointed, the product stopped working in a week."
+ORD10433,2025-08-19,West,Electro Mini,Partner,575.01,11,6325.11,3628.47,2696.64,5,"Great quality and fast delivery, highly recommend."
+ORD10543,2025-08-19,West,Electro Pro X1,Partner,1439.54,9,12955.86,7674.73,5281.13,5,The build quality exceeded my expectations.
+ORD10506,2025-08-20,East,Electro Ultra,Marketplace,1344.05,1,1344.05,780.13,563.92,2,"Very disappointed, the product stopped working in a week."
+ORD10006,2025-08-21,East,Electro Lite,Partner,2097.72,11,23074.92,13923.3,9151.62,1,"Would not recommend, had a lot of issues."
+ORD10024,2025-08-21,East,Electro Mini,Marketplace,1195.59,5,5977.95,3548.15,2429.8,3,"Absolutely love this product, works perfectly!"
+ORD10213,2025-08-21,Central,Electro Ultra,Marketplace,4500.67,3,13502.01,9724.31,3777.7,1,"Excellent value for money, will buy again."
+ORD10408,2025-08-21,East,Electro Ultra,Marketplace,3723.96,6,22343.76,15488.31,6855.45,1,"Excellent value for money, will buy again."
+ORD10596,2025-08-21,West,Electro Pro X1,Online,2638.0,6,15828.0,10220.62,5607.38,3,"Not worth the price, quality feels cheap."
+ORD10090,2025-08-22,Central,Electro Lite,Marketplace,1356.75,10,13567.5,8841.24,4726.26,3,"Very disappointed, the product stopped working in a week."
+ORD10198,2025-08-22,South,Electro Ultra,Retail Store,1974.85,10,19748.5,12119.77,7628.73,5,The build quality exceeded my expectations.
+ORD10193,2025-08-23,South,Electro Lite,Partner,717.96,5,3589.8,2329.7,1260.1,4,"Would not recommend, had a lot of issues."
+ORD10057,2025-08-25,South,Electro Pro X1,Partner,2204.97,4,8819.88,5653.01,3166.87,3,"Best purchase I made this year, five stars."
+ORD10380,2025-08-29,North,Electro Ultra,Online,2623.99,4,10495.96,6823.38,3672.58,5,"Delivery was delayed by two weeks, frustrating experience."
+ORD10537,2025-09-01,Central,Electro Pro X1,Marketplace,1680.51,7,11763.57,7650.61,4112.96,2,Delivery took a bit longer than expected.
+ORD10121,2025-09-03,West,Electro Mini,Online,2705.21,8,21641.68,12221.02,9420.66,1,Customer support was very helpful and quick.
+ORD10208,2025-09-03,South,Electro Lite,Partner,4697.61,12,56371.32,34066.56,22304.76,2,"Excellent value for money, will buy again."
+ORD10236,2025-09-03,South,Electro Max,Partner,4805.59,1,4805.59,2846.65,1958.94,4,"Great quality and fast delivery, highly recommend."
+ORD10108,2025-09-04,East,Electro Max,Online,2606.49,2,5212.98,3013.89,2199.09,4,"Would not recommend, had a lot of issues."
+ORD10538,2025-09-04,Central,Electro Lite,Marketplace,2277.93,10,22779.3,13422.02,9357.28,2,"Average experience overall, no major issues."
+ORD10188,2025-09-05,South,Electro Mini,Partner,2539.95,12,30479.4,17128.89,13350.51,4,Amazing experience from order to delivery.
+ORD10205,2025-09-05,South,Electro Lite,Partner,3010.39,4,12041.56,8890.25,3151.31,2,"Not worth the price, quality feels cheap."
+ORD10533,2025-09-05,South,Electro Mini,Online,3177.54,5,15887.7,8856.98,7030.72,1,"Delivery was delayed by two weeks, frustrating experience."
+ORD10544,2025-09-05,Central,Electro Lite,Online,2193.73,11,24131.03,15814.51,8316.52,3,"Absolutely love this product, works perfectly!"
+ORD10401,2025-09-07,North,Electro Mini,Marketplace,705.88,5,3529.4,2403.5,1125.9,3,"Excellent value for money, will buy again."
+ORD10387,2025-09-08,East,Electro Lite,Retail Store,4765.38,7,33357.66,18474.3,14883.36,2,Customer support was very helpful and quick.
+ORD10424,2025-09-09,Central,Electro Ultra,Partner,826.96,12,9923.52,6088.79,3834.73,5,Customer support was very helpful and quick.
+ORD10212,2025-09-11,South,Electro Max,Online,540.7,10,5407.0,3625.7,1781.3,3,"Not worth the price, quality feels cheap."
+ORD10282,2025-09-11,Central,Electro Ultra,Online,3076.21,5,15381.05,10843.99,4537.06,5,"Not worth the price, quality feels cheap."
+ORD10302,2025-09-11,West,Electro Pro X1,Retail Store,2747.12,10,27471.2,15499.32,11971.88,3,"Very disappointed, the product stopped working in a week."
+ORD10171,2025-09-12,West,Electro Max,Partner,4104.17,12,49250.04,31268.85,17981.19,5,Customer support was very helpful and quick.
+ORD10406,2025-09-12,North,Electro Pro X1,Marketplace,2354.52,9,21190.68,13982.03,7208.65,5,The product arrived damaged and support was unresponsive.
+ORD10311,2025-09-13,Central,Electro Lite,Partner,1206.89,2,2413.78,1759.29,654.49,2,"The product is okay, does what it says."
+ORD10412,2025-09-13,North,Electro Ultra,Online,2988.52,7,20919.64,15015.35,5904.29,5,Customer support was very helpful and quick.
+ORD10479,2025-09-13,South,Electro Lite,Retail Store,4426.34,4,17705.36,10549.59,7155.77,3,The product arrived damaged and support was unresponsive.
+ORD10488,2025-09-13,South,Electro Ultra,Partner,4033.0,5,20165.0,12102.93,8062.07,4,"Very disappointed, the product stopped working in a week."
+ORD10568,2025-09-13,Central,Electro Pro X1,Marketplace,1569.45,10,15694.5,10701.99,4992.51,1,Amazing experience from order to delivery.
+ORD10203,2025-09-14,Central,Electro Mini,Online,3674.99,9,33074.91,19562.76,13512.15,5,Amazing experience from order to delivery.
+ORD10253,2025-09-14,East,Electro Pro X1,Online,2465.9,2,4931.8,3048.44,1883.36,4,"Average experience overall, no major issues."
+ORD10586,2025-09-14,South,Electro Lite,Partner,4655.37,12,55864.44,40489.2,15375.24,2,"Super easy to set up and use, very satisfied."
+ORD10120,2025-09-15,South,Electro Ultra,Online,3771.59,11,41487.49,27144.86,14342.63,1,"Absolutely love this product, works perfectly!"
+ORD10246,2025-09-15,West,Electro Lite,Online,4630.22,9,41671.98,24160.56,17511.42,3,The build quality exceeded my expectations.
+ORD10146,2025-09-16,South,Electro Pro X1,Retail Store,3683.3,8,29466.4,19295.0,10171.4,3,"It's decent for the price, nothing special."
+ORD10221,2025-09-16,South,Electro Ultra,Retail Store,1239.42,9,11154.78,7120.86,4033.92,4,"Average experience overall, no major issues."
+ORD10244,2025-09-16,West,Electro Max,Online,3279.26,11,36071.86,26577.05,9494.81,4,"Would not recommend, had a lot of issues."
+ORD10320,2025-09-16,South,Electro Mini,Online,3162.53,1,3162.53,2014.52,1148.01,3,Customer service was slow and unhelpful.
+ORD10151,2025-09-18,East,Electro Pro X1,Partner,1888.9,4,7555.6,4671.98,2883.62,2,Delivery took a bit longer than expected.
+ORD10312,2025-09-18,North,Electro Pro X1,Online,1599.48,8,12795.84,7969.19,4826.65,1,Customer service was slow and unhelpful.
+ORD10429,2025-09-18,West,Electro Mini,Online,1832.95,11,20162.45,11865.65,8296.8,2,"Great quality and fast delivery, highly recommend."
+ORD10306,2025-09-19,South,Electro Lite,Partner,2257.29,11,24830.19,17446.8,7383.39,3,"The product is okay, does what it says."
+ORD10475,2025-09-20,East,Electro Ultra,Partner,3622.86,7,25360.02,16804.4,8555.62,4,"It's decent for the price, nothing special."
+ORD10169,2025-09-21,West,Electro Ultra,Marketplace,1638.91,11,18028.01,10604.45,7423.56,3,"Absolutely love this product, works perfectly!"
+ORD10309,2025-09-22,East,Electro Lite,Partner,1070.19,5,5350.95,3727.4,1623.55,3,"Absolutely love this product, works perfectly!"
+ORD10083,2025-09-23,West,Electro Max,Retail Store,4985.25,7,34896.75,23623.6,11273.15,4,"Great quality and fast delivery, highly recommend."
+ORD10402,2025-09-23,Central,Electro Ultra,Online,2446.82,12,29361.84,17608.75,11753.09,2,"Best purchase I made this year, five stars."
+ORD10495,2025-09-24,West,Electro Mini,Retail Store,1326.49,1,1326.49,762.74,563.75,1,The build quality exceeded my expectations.
+ORD10512,2025-09-24,North,Electro Max,Marketplace,3372.34,4,13489.36,8391.53,5097.83,1,"Excellent value for money, will buy again."
+ORD10232,2025-09-26,East,Electro Mini,Marketplace,1170.48,7,8193.36,4807.67,3385.69,2,"Excellent value for money, will buy again."
+ORD10520,2025-09-26,West,Electro Ultra,Retail Store,3257.68,6,19546.08,12352.36,7193.72,5,"Great quality and fast delivery, highly recommend."
+ORD10565,2025-09-26,West,Electro Ultra,Retail Store,2203.05,7,15421.35,8617.16,6804.19,5,"Super easy to set up and use, very satisfied."
+ORD10095,2025-09-27,West,Electro Pro X1,Retail Store,2343.9,11,25782.9,19182.25,6600.65,3,The build quality exceeded my expectations.
+ORD10014,2025-09-29,North,Electro Ultra,Partner,2697.73,2,5395.46,3970.09,1425.37,2,"Not worth the price, quality feels cheap."
+ORD10548,2025-09-29,East,Electro Max,Marketplace,2269.3,3,6807.9,3769.36,3038.54,3,"It's decent for the price, nothing special."
+ORD10598,2025-09-30,West,Electro Mini,Marketplace,1572.59,4,6290.36,4149.06,2141.3,1,"Delivery was delayed by two weeks, frustrating experience."
+ORD10155,2025-10-01,South,Electro Max,Marketplace,4566.88,4,18267.52,11391.04,6876.48,4,"Delivery was delayed by two weeks, frustrating experience."
+ORD10065,2025-10-03,West,Electro Mini,Marketplace,4214.81,10,42148.1,25443.93,16704.17,3,"Very disappointed, the product stopped working in a week."
+ORD10430,2025-10-03,Central,Electro Pro X1,Online,1447.52,11,15922.72,11221.0,4701.72,1,"Delivery was delayed by two weeks, frustrating experience."
+ORD10444,2025-10-03,South,Electro Max,Online,3772.41,1,3772.41,2715.82,1056.59,5,"Average experience overall, no major issues."
+ORD10081,2025-10-04,West,Electro Mini,Online,3190.16,7,22331.12,15562.71,6768.41,1,"The product is okay, does what it says."
+ORD10499,2025-10-04,East,Electro Ultra,Marketplace,1107.02,12,13284.24,8739.14,4545.1,5,"Packaging was fine, product works as described."
+ORD10552,2025-10-05,South,Electro Lite,Retail Store,3113.64,11,34250.04,24318.25,9931.79,5,"Not worth the price, quality feels cheap."
+ORD10165,2025-10-06,Central,Electro Ultra,Online,2256.04,8,18048.32,10083.72,7964.6,3,"Super easy to set up and use, very satisfied."
+ORD10267,2025-10-06,North,Electro Max,Online,991.16,4,3964.64,2701.98,1262.66,5,"Absolutely love this product, works perfectly!"
+ORD10346,2025-10-07,West,Electro Pro X1,Marketplace,4048.28,10,40482.8,27536.15,12946.65,4,Delivery took a bit longer than expected.
+ORD10529,2025-10-07,South,Electro Mini,Partner,2119.04,8,16952.32,10841.01,6111.31,3,"Absolutely love this product, works perfectly!"
+ORD10051,2025-10-08,West,Electro Lite,Marketplace,2524.31,4,10097.24,7249.54,2847.7,2,Amazing experience from order to delivery.
+ORD10085,2025-10-09,North,Electro Mini,Online,1914.33,6,11485.98,6583.58,4902.4,1,"Average experience overall, no major issues."
+ORD10210,2025-10-09,South,Electro Mini,Marketplace,2647.52,4,10590.08,7425.58,3164.5,1,The build quality exceeded my expectations.
+ORD10241,2025-10-09,East,Electro Max,Marketplace,4848.29,11,53331.19,37220.84,16110.35,2,"Super easy to set up and use, very satisfied."
+ORD10473,2025-10-09,East,Electro Ultra,Partner,2062.64,5,10313.2,6139.03,4174.17,4,"Delivery was delayed by two weeks, frustrating experience."
+ORD10527,2025-10-09,West,Electro Ultra,Partner,3457.89,9,31121.01,23331.01,7790.0,3,"Super easy to set up and use, very satisfied."
+ORD10528,2025-10-09,East,Electro Max,Marketplace,3937.83,7,27564.81,19715.21,7849.6,5,"Excellent value for money, will buy again."
+ORD10035,2025-10-10,South,Electro Mini,Retail Store,687.23,6,4123.38,3009.23,1114.15,3,"The product is okay, does what it says."
+ORD10183,2025-10-10,Central,Electro Lite,Retail Store,2445.78,1,2445.78,1751.86,693.92,2,The build quality exceeded my expectations.
+ORD10369,2025-10-10,East,Electro Max,Retail Store,4268.44,5,21342.2,14935.11,6407.09,1,"It's decent for the price, nothing special."
+ORD10240,2025-10-11,Central,Electro Ultra,Marketplace,1827.37,4,7309.48,4502.44,2807.04,4,"Excellent value for money, will buy again."
+ORD10313,2025-10-11,West,Electro Lite,Partner,1616.18,12,19394.16,11907.76,7486.4,3,The product arrived damaged and support was unresponsive.
+ORD10478,2025-10-11,South,Electro Mini,Partner,2089.92,10,20899.2,12619.25,8279.95,2,"Would not recommend, had a lot of issues."
+ORD10518,2025-10-11,South,Electro Pro X1,Retail Store,2521.23,5,12606.15,8298.9,4307.25,2,"Best purchase I made this year, five stars."
+ORD10068,2025-10-12,South,Electro Mini,Marketplace,2515.79,1,2515.79,1430.51,1085.28,3,"Excellent value for money, will buy again."
+ORD10128,2025-10-12,East,Electro Pro X1,Partner,3082.45,7,21577.15,15514.64,6062.51,5,The product arrived damaged and support was unresponsive.
+ORD10487,2025-10-12,West,Electro Mini,Retail Store,1155.3,12,13863.6,8039.63,5823.97,4,Customer service was slow and unhelpful.
+ORD10109,2025-10-13,East,Electro Pro X1,Marketplace,561.63,9,5054.67,2905.01,2149.66,5,The build quality exceeded my expectations.
+ORD10403,2025-10-13,Central,Electro Pro X1,Online,3394.29,3,10182.87,6630.2,3552.67,2,Amazing experience from order to delivery.
+ORD10526,2025-10-13,West,Electro Pro X1,Partner,3534.22,12,42410.64,28968.52,13442.12,2,Customer service was slow and unhelpful.
+ORD10136,2025-10-14,East,Electro Pro X1,Marketplace,4376.94,1,4376.94,2789.18,1587.76,3,"Great quality and fast delivery, highly recommend."
+ORD10150,2025-10-14,West,Electro Max,Retail Store,3514.52,12,42174.24,31606.76,10567.48,4,"Very disappointed, the product stopped working in a week."
+ORD10126,2025-10-15,Central,Electro Max,Online,2347.64,11,25824.04,19063.98,6760.06,3,"Absolutely love this product, works perfectly!"
+ORD10572,2025-10-15,South,Electro Mini,Partner,4690.66,2,9381.32,6601.66,2779.66,1,"Best purchase I made this year, five stars."
+ORD10060,2025-10-16,South,Electro Mini,Partner,3950.04,3,11850.12,7953.55,3896.57,1,"Would not recommend, had a lot of issues."
+ORD10252,2025-10-16,South,Electro Ultra,Marketplace,3545.66,9,31910.94,19668.18,12242.76,1,Delivery took a bit longer than expected.
+ORD10298,2025-10-16,North,Electro Ultra,Retail Store,2479.45,12,29753.4,17632.19,12121.21,5,"Packaging was fine, product works as described."
+ORD10594,2025-10-18,South,Electro Pro X1,Marketplace,936.68,5,4683.4,3217.01,1466.39,4,"Packaging was fine, product works as described."
+ORD10522,2025-10-20,West,Electro Mini,Partner,719.89,4,2879.56,1932.73,946.83,4,"Excellent value for money, will buy again."
+ORD10181,2025-10-21,East,Electro Mini,Retail Store,3252.77,2,6505.54,3663.59,2841.95,5,Amazing experience from order to delivery.
+ORD10217,2025-10-21,North,Electro Max,Partner,3616.46,1,3616.46,2472.06,1144.4,4,Customer support was very helpful and quick.
+ORD10137,2025-10-22,West,Electro Ultra,Marketplace,3691.75,7,25842.25,15709.58,10132.67,2,"Super easy to set up and use, very satisfied."
+ORD10474,2025-10-22,North,Electro Max,Retail Store,2331.11,2,4662.22,3085.11,1577.11,1,"Super easy to set up and use, very satisfied."
+ORD10042,2025-10-23,South,Electro Max,Online,3688.53,1,3688.53,2412.24,1276.29,2,"Would not recommend, had a lot of issues."
+ORD10491,2025-10-23,Central,Electro Ultra,Retail Store,4906.18,5,24530.9,15234.22,9296.68,4,"Packaging was fine, product works as described."
+ORD10589,2025-10-23,East,Electro Lite,Partner,1401.5,5,7007.5,4241.85,2765.65,1,Amazing experience from order to delivery.
+ORD10450,2025-10-24,Central,Electro Ultra,Retail Store,2193.97,7,15357.79,9568.81,5788.98,5,"The product is okay, does what it says."
+ORD10186,2025-10-25,South,Electro Lite,Partner,4290.39,10,42903.9,23950.62,18953.28,1,"Very disappointed, the product stopped working in a week."
+ORD10484,2025-10-25,North,Electro Max,Partner,3256.5,5,16282.5,9564.84,6717.66,4,The build quality exceeded my expectations.
+ORD10334,2025-10-27,South,Electro Lite,Online,1614.36,4,6457.44,3895.81,2561.63,1,"Would not recommend, had a lot of issues."
+ORD10113,2025-10-28,South,Electro Mini,Online,4250.62,10,42506.2,26847.9,15658.3,3,"Very disappointed, the product stopped working in a week."
+ORD10304,2025-10-28,North,Electro Pro X1,Partner,1469.84,1,1469.84,1087.29,382.55,5,The build quality exceeded my expectations.
+ORD10327,2025-10-28,East,Electro Pro X1,Online,4986.23,4,19944.92,14569.75,5375.17,1,Customer support was very helpful and quick.
+ORD10340,2025-10-28,North,Electro Max,Partner,1950.71,3,5852.13,4075.84,1776.29,3,Amazing experience from order to delivery.
+ORD10285,2025-10-29,East,Electro Ultra,Marketplace,1245.92,3,3737.76,2642.48,1095.28,5,"Very disappointed, the product stopped working in a week."
+ORD10001,2025-10-30,West,Electro Pro X1,Online,920.63,4,3682.52,2397.58,1284.94,5,"Excellent value for money, will buy again."
+ORD10400,2025-10-30,West,Electro Ultra,Marketplace,1314.67,7,9202.69,6495.56,2707.13,4,Delivery took a bit longer than expected.
+ORD10454,2025-10-30,South,Electro Mini,Online,1595.52,3,4786.56,3181.61,1604.95,5,"Absolutely love this product, works perfectly!"
+ORD10144,2025-11-01,Central,Electro Mini,Marketplace,3110.48,12,37325.76,27217.02,10108.74,3,"Excellent value for money, will buy again."
+ORD10261,2025-11-01,Central,Electro Lite,Marketplace,980.38,5,4901.9,2702.68,2199.22,3,"Best purchase I made this year, five stars."
+ORD10530,2025-11-02,North,Electro Ultra,Retail Store,4969.35,5,24846.75,13698.36,11148.39,3,Customer service was slow and unhelpful.
+ORD10547,2025-11-02,Central,Electro Pro X1,Retail Store,1393.94,8,11151.52,7383.84,3767.68,2,"The product is okay, does what it says."
+ORD10556,2025-11-02,South,Electro Lite,Online,2115.68,12,25388.16,17923.16,7465.0,3,Amazing experience from order to delivery.
+ORD10471,2025-11-03,Central,Electro Ultra,Retail Store,3267.35,11,35940.85,20026.68,15914.17,2,"Absolutely love this product, works perfectly!"
+ORD10127,2025-11-04,East,Electro Max,Online,3099.63,4,12398.52,7202.87,5195.65,3,"Great quality and fast delivery, highly recommend."
+ORD10569,2025-11-04,Central,Electro Pro X1,Retail Store,4468.76,5,22343.8,15058.68,7285.12,1,Delivery took a bit longer than expected.
+ORD10453,2025-11-05,North,Electro Lite,Marketplace,4149.28,12,49791.36,28513.91,21277.45,2,"Packaging was fine, product works as described."
+ORD10145,2025-11-06,West,Electro Ultra,Retail Store,4808.75,8,38470.0,21954.84,16515.16,1,"Not worth the price, quality feels cheap."
+ORD10597,2025-11-06,Central,Electro Lite,Online,2324.59,12,27895.08,19787.42,8107.66,3,"Great quality and fast delivery, highly recommend."
+ORD10349,2025-11-07,West,Electro Lite,Online,954.66,4,3818.64,2844.43,974.21,3,The build quality exceeded my expectations.
+ORD10459,2025-11-07,North,Electro Lite,Marketplace,4556.24,10,45562.4,25415.04,20147.36,1,"Average experience overall, no major issues."
+ORD10007,2025-11-08,South,Electro Ultra,Retail Store,1234.31,7,8640.17,5218.57,3421.6,5,"Would not recommend, had a lot of issues."
+ORD10414,2025-11-08,South,Electro Max,Marketplace,4835.17,5,24175.85,15486.3,8689.55,5,"Best purchase I made this year, five stars."
+ORD10100,2025-11-09,West,Electro Ultra,Retail Store,2738.5,10,27385.0,15845.61,11539.39,4,The build quality exceeded my expectations.
+ORD10178,2025-11-10,East,Electro Mini,Retail Store,1050.87,2,2101.74,1345.97,755.77,1,"Delivery was delayed by two weeks, frustrating experience."
+ORD10485,2025-11-10,East,Electro Max,Retail Store,2743.47,4,10973.88,6955.45,4018.43,4,"It's decent for the price, nothing special."
+ORD10164,2025-11-11,East,Electro Lite,Marketplace,1341.91,11,14761.01,8371.31,6389.7,5,"Very disappointed, the product stopped working in a week."
+ORD10277,2025-11-11,Central,Electro Pro X1,Retail Store,1908.34,4,7633.36,4664.56,2968.8,5,Customer support was very helpful and quick.
+ORD10330,2025-11-11,Central,Electro Ultra,Retail Store,3411.75,8,27294.0,17260.68,10033.32,1,"The product is okay, does what it says."
+ORD10447,2025-11-11,South,Electro Ultra,Retail Store,2506.99,3,7520.97,4988.44,2532.53,4,Delivery took a bit longer than expected.
+ORD10045,2025-11-12,Central,Electro Max,Marketplace,2964.72,1,2964.72,1810.78,1153.94,4,"Super easy to set up and use, very satisfied."
+ORD10161,2025-11-12,North,Electro Pro X1,Online,1650.66,3,4951.98,3267.12,1684.86,4,"Average experience overall, no major issues."
+ORD10441,2025-11-12,East,Electro Ultra,Retail Store,3043.98,6,18263.88,12995.48,5268.4,1,Customer service was slow and unhelpful.
+ORD10138,2025-11-13,West,Electro Max,Online,2464.2,2,4928.4,2950.45,1977.95,1,"Average experience overall, no major issues."
+ORD10153,2025-11-13,South,Electro Ultra,Marketplace,1193.14,3,3579.42,2563.83,1015.59,4,Delivery took a bit longer than expected.
+ORD10392,2025-11-13,North,Electro Max,Online,4030.42,8,32243.36,19014.86,13228.5,5,The build quality exceeded my expectations.
+ORD10096,2025-11-16,West,Electro Pro X1,Partner,4334.54,9,39010.86,24420.87,14589.99,5,Amazing experience from order to delivery.
+ORD10389,2025-11-16,North,Electro Ultra,Online,3477.86,11,38256.46,27438.45,10818.01,4,"Great quality and fast delivery, highly recommend."
+ORD10498,2025-11-17,South,Electro Lite,Retail Store,627.57,11,6903.27,4289.47,2613.8,4,"Delivery was delayed by two weeks, frustrating experience."
+ORD10551,2025-11-17,South,Electro Mini,Retail Store,3077.04,7,21539.28,16027.54,5511.74,4,"Not worth the price, quality feels cheap."
+ORD10567,2025-11-17,South,Electro Pro X1,Retail Store,4820.95,1,4820.95,3251.79,1569.16,4,Amazing experience from order to delivery.
+ORD10106,2025-11-18,North,Electro Max,Marketplace,649.14,6,3894.84,2712.65,1182.19,3,The build quality exceeded my expectations.
+ORD10358,2025-11-18,South,Electro Ultra,Partner,1937.87,12,23254.44,17041.66,6212.78,5,"Best purchase I made this year, five stars."
+ORD10273,2025-11-19,South,Electro Lite,Marketplace,2279.12,12,27349.44,18401.29,8948.15,4,"Best purchase I made this year, five stars."
+ORD10493,2025-11-20,Central,Electro Ultra,Marketplace,4319.05,2,8638.1,4887.63,3750.47,3,"Super easy to set up and use, very satisfied."
+ORD10098,2025-11-21,North,Electro Mini,Retail Store,3622.01,1,3622.01,2025.42,1596.59,3,"It's decent for the price, nothing special."
+ORD10421,2025-11-21,East,Electro Ultra,Retail Store,3991.66,4,15966.64,9721.06,6245.58,2,"Great quality and fast delivery, highly recommend."
+ORD10436,2025-11-21,South,Electro Max,Partner,4807.26,1,4807.26,3176.18,1631.08,1,"The product is okay, does what it says."
+ORD10105,2025-11-22,South,Electro Ultra,Partner,3548.94,12,42587.28,29959.9,12627.38,1,Delivery took a bit longer than expected.
+ORD10185,2025-11-22,Central,Electro Max,Retail Store,3311.6,10,33116.0,21747.13,11368.87,5,Customer support was very helpful and quick.
+ORD10290,2025-11-22,East,Electro Pro X1,Marketplace,1479.23,7,10354.61,7403.23,2951.38,3,"Super easy to set up and use, very satisfied."
+ORD10344,2025-11-22,North,Electro Max,Marketplace,550.28,4,2201.12,1320.47,880.65,1,The build quality exceeded my expectations.
+ORD10468,2025-11-22,North,Electro Pro X1,Retail Store,2621.51,10,26215.1,16701.0,9514.1,3,"Excellent value for money, will buy again."
+ORD10407,2025-11-23,East,Electro Ultra,Retail Store,3444.68,8,27557.44,20394.46,7162.98,2,"Absolutely love this product, works perfectly!"
+ORD10000,2025-11-24,North,Electro Pro X1,Partner,1601.01,3,4803.03,3349.13,1453.9,1,"Average experience overall, no major issues."
+ORD10102,2025-11-24,West,Electro Max,Marketplace,4302.87,4,17211.48,12906.45,4305.03,2,"Very disappointed, the product stopped working in a week."
+ORD10343,2025-11-24,Central,Electro Pro X1,Marketplace,1131.9,12,13582.8,7681.91,5900.89,2,"Super easy to set up and use, very satisfied."
+ORD10470,2025-11-24,West,Electro Mini,Online,1406.68,11,15473.48,11390.83,4082.65,1,"Excellent value for money, will buy again."
+ORD10040,2025-11-25,Central,Electro Mini,Partner,4725.57,2,9451.14,6855.93,2595.21,1,The build quality exceeded my expectations.
+ORD10157,2025-11-25,West,Electro Max,Online,3700.3,9,33302.7,23985.71,9316.99,3,Customer support was very helpful and quick.
+ORD10187,2025-11-25,Central,Electro Max,Retail Store,3950.32,7,27652.24,18627.15,9025.09,3,The build quality exceeded my expectations.
+ORD10268,2025-11-27,West,Electro Max,Marketplace,975.75,2,1951.5,1174.31,777.19,4,"Excellent value for money, will buy again."
+ORD10111,2025-11-28,North,Electro Mini,Partner,3420.58,2,6841.16,3953.89,2887.27,4,"Not worth the price, quality feels cheap."
+ORD10238,2025-11-29,East,Electro Max,Partner,2117.4,8,16939.2,10895.31,6043.89,4,"Would not recommend, had a lot of issues."
+ORD10399,2025-11-29,South,Electro Pro X1,Retail Store,3631.76,1,3631.76,2710.43,921.33,4,"Very disappointed, the product stopped working in a week."
+ORD10505,2025-11-29,Central,Electro Max,Marketplace,1345.0,2,2690.0,1577.64,1112.36,5,Amazing experience from order to delivery.
+ORD10059,2025-11-30,North,Electro Pro X1,Retail Store,1396.12,1,1396.12,941.36,454.76,1,Amazing experience from order to delivery.
+ORD10494,2025-12-01,East,Electro Max,Marketplace,1719.62,8,13756.96,9715.09,4041.87,5,"Would not recommend, had a lot of issues."
+ORD10009,2025-12-02,West,Electro Mini,Marketplace,1141.92,3,3425.76,2053.15,1372.61,5,"It's decent for the price, nothing special."
+ORD10376,2025-12-02,West,Electro Max,Partner,4580.1,7,32060.7,20123.06,11937.64,3,"Excellent value for money, will buy again."
+ORD10086,2025-12-03,Central,Electro Mini,Marketplace,742.92,9,6686.28,4161.25,2525.03,1,"Packaging was fine, product works as described."
+ORD10318,2025-12-03,West,Electro Max,Online,1422.37,4,5689.48,3606.92,2082.56,3,Customer service was slow and unhelpful.
+ORD10521,2025-12-04,North,Electro Pro X1,Retail Store,1302.87,1,1302.87,769.24,533.63,1,"Great quality and fast delivery, highly recommend."
+ORD10566,2025-12-04,South,Electro Lite,Retail Store,1303.9,12,15646.8,8766.31,6880.49,3,Amazing experience from order to delivery.
+ORD10079,2025-12-05,South,Electro Mini,Online,2949.53,11,32444.83,18811.44,13633.39,1,Customer support was very helpful and quick.
+ORD10118,2025-12-05,North,Electro Lite,Online,2111.09,4,8444.36,5638.9,2805.46,1,The build quality exceeded my expectations.
+ORD10255,2025-12-05,West,Electro Pro X1,Partner,4090.25,12,49083.0,27717.24,21365.76,2,"Best purchase I made this year, five stars."
+ORD10456,2025-12-05,East,Electro Pro X1,Retail Store,2520.42,8,20163.36,14587.39,5575.97,5,"Best purchase I made this year, five stars."
+ORD10031,2025-12-06,North,Electro Lite,Partner,1018.43,2,2036.86,1422.71,614.15,5,The build quality exceeded my expectations.
+ORD10069,2025-12-06,Central,Electro Max,Marketplace,2989.63,6,17937.78,11392.3,6545.48,3,"It's decent for the price, nothing special."
+ORD10094,2025-12-06,South,Electro Mini,Online,1067.11,10,10671.1,6577.65,4093.45,1,Amazing experience from order to delivery.
+ORD10397,2025-12-06,South,Electro Max,Partner,4524.37,10,45243.7,27311.9,17931.8,3,"It's decent for the price, nothing special."
+ORD10294,2025-12-07,South,Electro Pro X1,Marketplace,3314.22,12,39770.64,27437.3,12333.34,1,"Great quality and fast delivery, highly recommend."
+ORD10050,2025-12-08,Central,Electro Ultra,Partner,4774.18,8,38193.44,25686.25,12507.19,4,"Average experience overall, no major issues."
+ORD10134,2025-12-08,East,Electro Pro X1,Retail Store,2277.69,10,22776.9,12776.85,10000.05,2,"Excellent value for money, will buy again."
+ORD10308,2025-12-08,South,Electro Pro X1,Online,3684.55,12,44214.6,24418.4,19796.2,5,"Super easy to set up and use, very satisfied."
+ORD10019,2025-12-09,West,Electro Lite,Retail Store,3754.09,10,37540.9,24973.8,12567.1,4,Amazing experience from order to delivery.
+ORD10174,2025-12-10,West,Electro Max,Retail Store,4786.55,3,14359.65,10335.13,4024.52,1,"Packaging was fine, product works as described."
+ORD10223,2025-12-11,East,Electro Pro X1,Marketplace,1644.06,1,1644.06,1149.46,494.6,4,"The product is okay, does what it says."
+ORD10416,2025-12-11,South,Electro Lite,Partner,3695.59,6,22173.54,14689.0,7484.54,5,"Packaging was fine, product works as described."
+ORD10129,2025-12-12,Central,Electro Pro X1,Partner,629.29,5,3146.45,2172.75,973.7,3,"Super easy to set up and use, very satisfied."
+ORD10272,2025-12-13,South,Electro Lite,Retail Store,2982.6,6,17895.6,11846.35,6049.25,4,Customer service was slow and unhelpful.
+ORD10196,2025-12-15,Central,Electro Pro X1,Retail Store,4886.87,7,34208.09,21367.73,12840.36,3,The product arrived damaged and support was unresponsive.
+ORD10202,2025-12-15,South,Electro Pro X1,Online,1357.53,8,10860.24,6654.49,4205.75,4,"Excellent value for money, will buy again."
+ORD10220,2025-12-15,Central,Electro Pro X1,Marketplace,2875.78,6,17254.68,9759.6,7495.08,5,"The product is okay, does what it says."
+ORD10476,2025-12-15,West,Electro Ultra,Online,2667.87,5,13339.35,7516.87,5822.48,2,Delivery took a bit longer than expected.
+ORD10012,2025-12-16,Central,Electro Max,Partner,1000.98,7,7006.86,4075.41,2931.45,5,The build quality exceeded my expectations.
+ORD10179,2025-12-16,East,Electro Max,Online,2973.99,5,14869.95,10829.28,4040.67,2,"Would not recommend, had a lot of issues."
+ORD10248,2025-12-17,North,Electro Pro X1,Online,2322.75,7,16259.25,10739.89,5519.36,2,"Absolutely love this product, works perfectly!"
+ORD10218,2025-12-18,Central,Electro Max,Online,3373.2,5,16866.0,10516.1,6349.9,4,Customer support was very helpful and quick.
+ORD10299,2025-12-18,West,Electro Lite,Online,4533.67,3,13601.01,9527.36,4073.65,3,"Packaging was fine, product works as described."
+ORD10483,2025-12-18,South,Electro Mini,Online,3641.1,8,29128.8,17859.75,11269.05,4,"Excellent value for money, will buy again."
+ORD10293,2025-12-19,South,Electro Max,Retail Store,4433.91,5,22169.55,12607.11,9562.44,3,"Great quality and fast delivery, highly recommend."
+ORD10575,2025-12-19,Central,Electro Max,Marketplace,3238.8,6,19432.8,11697.22,7735.58,3,"Average experience overall, no major issues."
+ORD10173,2025-12-20,West,Electro Max,Marketplace,689.6,6,4137.6,2784.48,1353.12,1,"Absolutely love this product, works perfectly!"
+ORD10206,2025-12-20,West,Electro Max,Marketplace,2068.61,12,24823.32,15010.45,9812.87,4,"Best purchase I made this year, five stars."
+ORD10301,2025-12-20,North,Electro Max,Retail Store,2828.87,9,25459.83,14963.49,10496.34,2,"Absolutely love this product, works perfectly!"
+ORD10250,2025-12-21,Central,Electro Mini,Partner,708.53,2,1417.06,973.36,443.7,2,"Absolutely love this product, works perfectly!"
+ORD10271,2025-12-23,West,Electro Max,Online,1850.19,12,22202.28,12722.29,9479.99,1,"Would not recommend, had a lot of issues."
+ORD10093,2025-12-24,South,Electro Ultra,Marketplace,1550.03,7,10850.21,6062.33,4787.88,4,"Packaging was fine, product works as described."
+ORD10307,2025-12-24,West,Electro Lite,Online,1599.16,7,11194.12,6416.44,4777.68,3,"The product is okay, does what it says."
+ORD10461,2025-12-24,Central,Electro Mini,Retail Store,4721.9,8,37775.2,26741.48,11033.72,4,"Great quality and fast delivery, highly recommend."
+ORD10415,2025-12-25,Central,Electro Max,Partner,3702.43,9,33321.87,22542.8,10779.07,3,The build quality exceeded my expectations.
+ORD10070,2025-12-26,West,Electro Max,Partner,1630.32,2,3260.64,2263.72,996.92,2,Customer support was very helpful and quick.
+ORD10123,2025-12-26,North,Electro Ultra,Retail Store,2434.31,4,9737.24,6161.36,3575.88,4,"Delivery was delayed by two weeks, frustrating experience."
+ORD10034,2025-12-28,West,Electro Ultra,Online,1002.43,12,12029.16,8790.74,3238.42,5,"Super easy to set up and use, very satisfied."
+ORD10072,2025-12-29,Central,Electro Lite,Partner,703.82,1,703.82,464.99,238.83,4,Delivery took a bit longer than expected.
+ORD10577,2025-12-29,East,Electro Lite,Online,1030.93,8,8247.44,5567.78,2679.66,5,"Excellent value for money, will buy again."
